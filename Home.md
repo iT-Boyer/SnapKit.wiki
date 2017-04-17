@@ -45,19 +45,19 @@ box.snp.makeConstraints { (make) -> Void in
 make.centerX.lessThanOrEqualTo(view2.snp.left)
 ```
 与原属性的对应关系
-| ViewAttribute | NSLayoutAttribute |
-|:-------|:-------|
-| view.snp.left	| NSLayoutAttribute.left |
-| view.snp.right	| NSLayoutAttribute.right |
-| view.snp.top	| NSLayoutAttribute.top |
-| view.snp.bottom	| NSLayoutAttribute.bottom |
-| view.snp.leading	| NSLayoutAttribute.leading |
-| view.snp.trailing	| NSLayoutAttribute.trailing |
-| view.snp.width	| NSLayoutAttribute.width |
-| view.snp.height	| NSLayoutAttribute.height |
-| view.snp.centerX	| NSLayoutAttribute.centerX |
-| view.snp.centerY	| NSLayoutAttribute.centerY |
-| view.snp.lastBaseline	| NSLayoutAttribute.lastBaseline |
+ ViewAttribute | NSLayoutAttribute 
+-------|:-------
+ view.snp.left	| NSLayoutAttribute.left 
+ view.snp.right	| NSLayoutAttribute.right 
+ view.snp.top	| NSLayoutAttribute.top 
+ view.snp.bottom	| NSLayoutAttribute.bottom 
+ view.snp.leading	| NSLayoutAttribute.leading 
+ view.snp.trailing	| NSLayoutAttribute.trailing 
+ view.snp.width	| NSLayoutAttribute.width 
+ view.snp.height	| NSLayoutAttribute.height 
+ view.snp.centerX	| NSLayoutAttribute.centerX 
+ view.snp.centerY	| NSLayoutAttribute.centerY 
+ view.snp.lastBaseline	| NSLayoutAttribute.lastBaseline 
 ###  UIView/NSView
 `view.left`是大于或等于`label.left`:
 ```swift
