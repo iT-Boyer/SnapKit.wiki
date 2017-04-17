@@ -5,7 +5,6 @@ Swift 3.0+
 
 
 ## 使用
-SnapKit is designed to be extremely easy to use. Let's say we want to layout a box that is constrained to it's superview's edges with 20pts of padding.
 SnapKit非常易用。例如：布局一个box，与父试图内边距为20pts空间。
 ```swift
 let box = UIView()
@@ -46,19 +45,19 @@ box.snp.makeConstraints { (make) -> Void in
 make.centerX.lessThanOrEqualTo(view2.snp.left)
 ```
 与原属性的对应关系
-|ViewAttribute|NSLayoutAttribute|
+| ViewAttribute | NSLayoutAttribute |
 |:-------|:-------|
-|view.snp.left	|NSLayoutAttribute.left|
-|view.snp.right	|NSLayoutAttribute.right|
-|view.snp.top	|NSLayoutAttribute.top|
-|view.snp.bottom	|NSLayoutAttribute.bottom|
-|view.snp.leading	|NSLayoutAttribute.leading|
-|view.snp.trailing	|NSLayoutAttribute.trailing|
-|view.snp.width	|NSLayoutAttribute.width|
-|view.snp.height	|NSLayoutAttribute.height|
-|view.snp.centerX	|NSLayoutAttribute.centerX|
-|view.snp.centerY	|NSLayoutAttribute.centerY|
-|view.snp.lastBaseline	|NSLayoutAttribute.lastBaseline|
+| view.snp.left	| NSLayoutAttribute.left |
+| view.snp.right	| NSLayoutAttribute.right |
+| view.snp.top	| NSLayoutAttribute.top |
+| view.snp.bottom	| NSLayoutAttribute.bottom |
+| view.snp.leading	| NSLayoutAttribute.leading |
+| view.snp.trailing	| NSLayoutAttribute.trailing |
+| view.snp.width	| NSLayoutAttribute.width |
+| view.snp.height	| NSLayoutAttribute.height |
+| view.snp.centerX	| NSLayoutAttribute.centerX |
+| view.snp.centerY	| NSLayoutAttribute.centerY |
+| view.snp.lastBaseline	| NSLayoutAttribute.lastBaseline |
 ###  UIView/NSView
 `view.left`是大于或等于`label.left`:
 ```swift
