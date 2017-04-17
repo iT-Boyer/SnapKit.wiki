@@ -46,7 +46,7 @@ make.centerX.lessThanOrEqualTo(view2.snp.left)
 ```
 与原属性的对应关系
  ViewAttribute | NSLayoutAttribute 
--------|:-------
+-------|-------
  view.snp.left	| NSLayoutAttribute.left 
  view.snp.right	| NSLayoutAttribute.right 
  view.snp.top	| NSLayoutAttribute.top 
