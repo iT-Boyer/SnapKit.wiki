@@ -119,18 +119,18 @@ make.center.equalTo(button1)
 // make centerX = superview.centerX + 5, centerY = superview.centerY + 5
 make.center.equalTo(superview).offset(5)
 ```
-You can chain view attributes for increased readability:
-
+可以通过使用 视图属性链 来增加可读性:
+```swift
 // All edges but the top should equal those of the superview
 make.left.right.bottom.equalTo(superview)
 make.top.equalTo(otherView)
-Hold on for dear life
-Sometimes you need modify existing constraints in order to animate or remove/replace constraints. In SnapKit there are a few different approaches to updating constraints.
+```
+## Hold on for dear life
+有时，您需要修改现有的约束，以动画或删除/替换约束。在SnapKit有几个不同的方法来更新约束。
+### 约束的引用
 
-1. References
-
-You can hold on to a reference of a particular constraint by assigning the result of a constraint make expression to a local variable or a class property. You could also reference multiple constraints by storing them away in an array.
-
+通过赋值表达式，将一个特定的约束分配一个本地变量或类属性，来得到一个约束引用，也可以用数组来存储多个约束变量，得到一个多个约束的引用。
+```swift
 var topConstraint: Constraint? = nil
 
 ...
@@ -147,9 +147,10 @@ self.topConstraint.uninstall()
 
 // or if you want to update the constraint
 self.topConstraint.updateOffset(5)
-2. snp.updateConstraints
-Alternative if you are only updating the constant value of the constraint you can use the method snp.updateConstraints instead of snp.makeConstraints
-
+```
+### snp.updateConstraints
+如果你只是更新约束的常量值，可以使用的方法`snp.updateConstraints`代替`snp.makeConstraints`
+```swift
 // this is Apple's recommended place for adding/updating constraints
 // this method can get called multiple times in response to setNeedsUpdateConstraints
 // which can be called by UIKit internally or in your code if you need to trigger an update to your constraints
@@ -165,9 +166,11 @@ override func updateConstraints() {
    // according to Apple super should be called at end of method
      super.updateConstraints()
 }
-3. snp.remakeConstraints
-snp.remakeConstraints is similar to snp.makeConstraints, but will first remove all existing constraints installed by SnapKit.
+```
 
+### snp.remakeConstraints
+`snp.remakeConstraints` 类似于`snp.makeConstraints`，但SnapKit会首先删除所有现有约束，再安装。
+```swift
 func changeButtonPosition() {
   self.button.snp.remakeConstraints { (make) -> Void in 
     make.size.equalTo(self.buttonSize)
@@ -180,3 +183,4 @@ func changeButtonPosition() {
     }
   }
 }
+```
